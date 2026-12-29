@@ -89,12 +89,22 @@ module XRef
       @referenced_objects = Hash.new { |hash, key| hash[key] = ReferencedObjects.new }
     end
    
-    def add(ref)
-      @referenced_objects[ref.obj_type].add(ref)
-      prttxt = sprintf('%s^%d^%s^', XRef.data_title(ref.obj_type), ref.obj_id,
-        XRef.obj_name(ref.obj_type, ref.obj_id))
-      prttxt += sprintf('%s^%d^%s^', XRef.data_title(ref.src_type), ref.src_id,
-        XRef.obj_name(ref.src_type, ref.src_id))
+    def add(ref) #adding a reference here. 
+      #it grabs whatever you're trying to stick into it.
+      @referenced_objects[ref.obj_type].add(ref) # (heres the alias)
+      
+      # all your thingies are put into here, organized into boxes based on type.
+      # and here you get to add a new ref!
+      
+      #first of all, check if its nil or not!!!
+      if ref.obj_id
+      prttxt = sprintf('%s^%d^%s^', XRef.data_title(ref.obj_type), ref.obj_id, XRef.obj_name(ref.obj_type, ref.obj_id))
+      prttxt += sprintf('%s^%d^%s^', XRef.data_title(ref.src_type), ref.src_id, XRef.obj_name(ref.src_type, ref.src_id))
+    else
+            prttxt = sprintf('%s^%d^%s^', XRef.data_title(ref.obj_type), 0, XRef.obj_name(ref.obj_type, ref.obj_id))
+      prttxt += sprintf('%s^%d^%s^', XRef.data_title(ref.src_type), 0, XRef.obj_name(ref.src_type, ref.src_id))
+    end
+    
       if ref.evt && ref.evt.evt_id
         prttxt += sprintf('EV%03d^%s^', ref.evt.evt_id, ref.evt.evt_name)
       else

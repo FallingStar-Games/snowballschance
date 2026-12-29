@@ -261,7 +261,87 @@ root: !ruby/object:RPG::Map
         walk_anime: true
         move_speed: 3
         through: true
-      name: topaz
+      - !ruby/object:RPG::Event::Page
+        list:
+        - !ruby/object:RPG::EventCommand
+          parameters: []
+          indent: 0
+          code: 0
+        move_type: 0
+        direction_fix: false
+        condition: !ruby/object:RPG::Event::Page::Condition
+          switch2_valid: false
+          self_switch_ch: A
+          switch1_id: 12
+          switch1_valid: true
+          variable_value: 10
+          self_switch_valid: false
+          variable_id: 64
+          variable_valid: true
+          switch2_id: 1
+        move_route: !ruby/object:RPG::MoveRoute
+          list:
+          - !ruby/object:RPG::MoveCommand
+            parameters: []
+            code: 0
+          skippable: false
+          repeat: true
+        trigger: 0
+        step_anime: true
+        move_frequency: 3
+        always_on_top: false
+        graphic: !ruby/object:RPG::Event::Page::Graphic
+          opacity: 255
+          character_name: topaz_floatx2
+          pattern: 0
+          tile_id: 0
+          direction: 8
+          blend_type: 0
+          character_hue: 0
+        walk_anime: true
+        move_speed: 3
+        through: true
+      - !ruby/object:RPG::Event::Page
+        list:
+        - !ruby/object:RPG::EventCommand
+          parameters: []
+          indent: 0
+          code: 0
+        move_type: 0
+        direction_fix: false
+        condition: !ruby/object:RPG::Event::Page::Condition
+          switch2_valid: false
+          self_switch_ch: A
+          switch1_id: 12
+          switch1_valid: true
+          variable_value: 11
+          self_switch_valid: false
+          variable_id: 64
+          variable_valid: true
+          switch2_id: 1
+        move_route: !ruby/object:RPG::MoveRoute
+          list:
+          - !ruby/object:RPG::MoveCommand
+            parameters: []
+            code: 0
+          skippable: false
+          repeat: true
+        trigger: 0
+        step_anime: false
+        move_frequency: 3
+        always_on_top: false
+        graphic: !ruby/object:RPG::Event::Page::Graphic
+          opacity: 255
+          character_name: topazx2
+          pattern: 0
+          tile_id: 0
+          direction: 8
+          blend_type: 0
+          character_hue: 0
+        walk_anime: true
+        move_speed: 3
+        through: true
+      name: topaz \al_update
       y: 20
       x: 11
       id: 11
@@ -1106,7 +1186,7 @@ root: !ruby/object:RPG::Map
         walk_anime: true
         move_speed: 3
         through: false
-      name: level 4 controller
+      name: level 4 controller \al_update
       y: 22
       x: 1
       id: 1
@@ -1151,8 +1231,110 @@ root: !ruby/object:RPG::Map
           character_hue: 0
         walk_anime: true
         move_speed: 3
-        through: false
-      name: ranger
+        through: true
+      - !ruby/object:RPG::Event::Page
+        list:
+        - !ruby/object:RPG::EventCommand
+          parameters: []
+          indent: 0
+          code: 0
+        move_type: 3
+        direction_fix: true
+        condition: !ruby/object:RPG::Event::Page::Condition
+          switch2_valid: false
+          self_switch_ch: A
+          switch1_id: 12
+          switch1_valid: true
+          variable_value: 10
+          self_switch_valid: true
+          variable_id: 64
+          variable_valid: true
+          switch2_id: 1
+        move_route: !ruby/object:RPG::MoveRoute
+          list:
+          - !ruby/object:RPG::MoveCommand
+            parameters:
+            - rangersp1x2
+            - 0
+            - 8
+            - 1
+            code: 41
+          - !ruby/object:RPG::MoveCommand
+            parameters:
+            - 2
+            code: 15
+          - !ruby/object:RPG::MoveCommand
+            parameters:
+            - rangersp1x2
+            - 0
+            - 8
+            - 0
+            code: 41
+          - !ruby/object:RPG::MoveCommand
+            parameters:
+            - 2
+            code: 15
+          - !ruby/object:RPG::MoveCommand
+            parameters: []
+            code: 0
+          skippable: false
+          repeat: true
+        trigger: 0
+        step_anime: false
+        move_frequency: 3
+        always_on_top: false
+        graphic: !ruby/object:RPG::Event::Page::Graphic
+          opacity: 255
+          character_name: rangersp1x2
+          pattern: 0
+          tile_id: 0
+          direction: 8
+          blend_type: 0
+          character_hue: 0
+        walk_anime: false
+        move_speed: 3
+        through: true
+      - !ruby/object:RPG::Event::Page
+        list:
+        - !ruby/object:RPG::EventCommand
+          parameters: []
+          indent: 0
+          code: 0
+        move_type: 0
+        direction_fix: false
+        condition: !ruby/object:RPG::Event::Page::Condition
+          switch2_valid: false
+          self_switch_ch: A
+          switch1_id: 12
+          switch1_valid: true
+          variable_value: 11
+          self_switch_valid: true
+          variable_id: 64
+          variable_valid: true
+          switch2_id: 1
+        move_route: !ruby/object:RPG::MoveRoute
+          list:
+          - !ruby/object:RPG::MoveCommand
+            parameters: []
+            code: 0
+          skippable: false
+          repeat: true
+        trigger: 0
+        step_anime: false
+        move_frequency: 3
+        always_on_top: false
+        graphic: !ruby/object:RPG::Event::Page::Graphic
+          opacity: 255
+          character_name: werewolfx2
+          pattern: 0
+          tile_id: 0
+          direction: 8
+          blend_type: 0
+          character_hue: 0
+        walk_anime: true
+        move_speed: 3
+        through: true
+      name: ranger \al_update
       y: 21
       x: 11
       id: 12
@@ -1690,7 +1872,87 @@ root: !ruby/object:RPG::Map
         walk_anime: true
         move_speed: 3
         through: false
-      name: frie
+      - !ruby/object:RPG::Event::Page
+        list:
+        - !ruby/object:RPG::EventCommand
+          parameters: []
+          indent: 0
+          code: 0
+        move_type: 0
+        direction_fix: true
+        condition: !ruby/object:RPG::Event::Page::Condition
+          switch2_valid: false
+          self_switch_ch: A
+          switch1_id: 12
+          switch1_valid: true
+          variable_value: 10
+          self_switch_valid: false
+          variable_id: 64
+          variable_valid: true
+          switch2_id: 1
+        move_route: !ruby/object:RPG::MoveRoute
+          list:
+          - !ruby/object:RPG::MoveCommand
+            parameters: []
+            code: 0
+          skippable: false
+          repeat: true
+        trigger: 0
+        step_anime: true
+        move_frequency: 3
+        always_on_top: false
+        graphic: !ruby/object:RPG::Event::Page::Graphic
+          opacity: 255
+          character_name: friesp2x2
+          pattern: 0
+          tile_id: 0
+          direction: 2
+          blend_type: 0
+          character_hue: 0
+        walk_anime: false
+        move_speed: 3
+        through: true
+      - !ruby/object:RPG::Event::Page
+        list:
+        - !ruby/object:RPG::EventCommand
+          parameters: []
+          indent: 0
+          code: 0
+        move_type: 0
+        direction_fix: false
+        condition: !ruby/object:RPG::Event::Page::Condition
+          switch2_valid: false
+          self_switch_ch: A
+          switch1_id: 12
+          switch1_valid: true
+          variable_value: 11
+          self_switch_valid: false
+          variable_id: 64
+          variable_valid: true
+          switch2_id: 1
+        move_route: !ruby/object:RPG::MoveRoute
+          list:
+          - !ruby/object:RPG::MoveCommand
+            parameters: []
+            code: 0
+          skippable: false
+          repeat: true
+        trigger: 0
+        step_anime: false
+        move_frequency: 3
+        always_on_top: false
+        graphic: !ruby/object:RPG::Event::Page::Graphic
+          opacity: 255
+          character_name: friex2
+          pattern: 0
+          tile_id: 0
+          direction: 8
+          blend_type: 0
+          character_hue: 0
+        walk_anime: true
+        move_speed: 3
+        through: true
+      name: frie \al_update
       y: 22
       x: 11
       id: 13
@@ -2386,6 +2648,67 @@ root: !ruby/object:RPG::Map
       y: 12
       x: 2
       id: 19
+    25: !ruby/object:RPG::Event
+      pages:
+      - !ruby/object:RPG::Event::Page
+        list:
+        - !ruby/object:RPG::EventCommand
+          parameters:
+          - 36
+          indent: 0
+          code: 117
+        - !ruby/object:RPG::EventCommand
+          parameters:
+          - 'Do not remove the snow bunny from the enclosure. '
+          indent: 0
+          code: 101
+        - !ruby/object:RPG::EventCommand
+          parameters:
+          - It is for your safety, not theirs.
+          indent: 0
+          code: 401
+        - !ruby/object:RPG::EventCommand
+          parameters: []
+          indent: 0
+          code: 0
+        move_type: 0
+        direction_fix: false
+        condition: !ruby/object:RPG::Event::Page::Condition
+          switch2_valid: false
+          self_switch_ch: A
+          switch1_id: 1
+          switch1_valid: false
+          variable_value: 0
+          self_switch_valid: false
+          variable_id: 1
+          variable_valid: false
+          switch2_id: 1
+        move_route: !ruby/object:RPG::MoveRoute
+          list:
+          - !ruby/object:RPG::MoveCommand
+            parameters: []
+            code: 0
+          skippable: false
+          repeat: true
+        trigger: 0
+        step_anime: false
+        move_frequency: 3
+        always_on_top: false
+        graphic: !ruby/object:RPG::Event::Page::Graphic
+          opacity: 255
+          character_name: ''
+          pattern: 0
+          tile_id: 0
+          direction: 2
+          blend_type: 0
+          character_hue: 0
+        walk_anime: true
+        move_speed: 3
+        through: false
+      name: EV025
+      y: 6
+      x: 11
+      id: 25
     14: !ruby/object:RPG::Event
       pages:
       - !ruby/object:RPG::Event::Page
@@ -2427,8 +2750,88 @@ root: !ruby/object:RPG::Map
           character_hue: 0
         walk_anime: true
         move_speed: 3
+        through: true
+      - !ruby/object:RPG::Event::Page
+        list:
+        - !ruby/object:RPG::EventCommand
+          parameters: []
+          indent: 0
+          code: 0
+        move_type: 0
+        direction_fix: true
+        condition: !ruby/object:RPG::Event::Page::Condition
+          switch2_valid: false
+          self_switch_ch: A
+          switch1_id: 12
+          switch1_valid: true
+          variable_value: 10
+          self_switch_valid: false
+          variable_id: 64
+          variable_valid: true
+          switch2_id: 1
+        move_route: !ruby/object:RPG::MoveRoute
+          list:
+          - !ruby/object:RPG::MoveCommand
+            parameters: []
+            code: 0
+          skippable: false
+          repeat: true
+        trigger: 0
+        step_anime: true
+        move_frequency: 3
+        always_on_top: false
+        graphic: !ruby/object:RPG::Event::Page::Graphic
+          opacity: 255
+          character_name: vernsp3x2
+          pattern: 0
+          tile_id: 0
+          direction: 8
+          blend_type: 0
+          character_hue: 0
+        walk_anime: false
+        move_speed: 3
+        through: true
+      - !ruby/object:RPG::Event::Page
+        list:
+        - !ruby/object:RPG::EventCommand
+          parameters: []
+          indent: 0
+          code: 0
+        move_type: 0
+        direction_fix: false
+        condition: !ruby/object:RPG::Event::Page::Condition
+          switch2_valid: false
+          self_switch_ch: A
+          switch1_id: 12
+          switch1_valid: true
+          variable_value: 11
+          self_switch_valid: false
+          variable_id: 64
+          variable_valid: true
+          switch2_id: 1
+        move_route: !ruby/object:RPG::MoveRoute
+          list:
+          - !ruby/object:RPG::MoveCommand
+            parameters: []
+            code: 0
+          skippable: false
+          repeat: true
+        trigger: 0
+        step_anime: false
+        move_frequency: 3
+        always_on_top: false
+        graphic: !ruby/object:RPG::Event::Page::Graphic
+          opacity: 255
+          character_name: vernx2
+          pattern: 0
+          tile_id: 0
+          direction: 8
+          blend_type: 0
+          character_hue: 0
+        walk_anime: true
+        move_speed: 3
         through: false
-      name: vern
+      name: vern \al_update
       y: 21
       x: 12
       id: 14
@@ -2558,6 +2961,11 @@ root: !ruby/object:RPG::Map
           - 18
           indent: 1
           code: 117
+        - !ruby/object:RPG::EventCommand
+          parameters:
+          - skip
+          indent: 1
+          code: 119
         - !ruby/object:RPG::EventCommand
           parameters:
           - bunny moves <  > > <
@@ -4021,6 +4429,11 @@ root: !ruby/object:RPG::Map
           code: 509
         - !ruby/object:RPG::EventCommand
           parameters:
+          - 50
+          indent: 0
+          code: 106
+        - !ruby/object:RPG::EventCommand
+          parameters:
           - - bun
             - soft
             - bnuuy
@@ -4718,6 +5131,20 @@ root: !ruby/object:RPG::Map
           code: 210
         - !ruby/object:RPG::EventCommand
           parameters:
+          - skip
+          indent: 1
+          code: 118
+        - !ruby/object:RPG::EventCommand
+          parameters:
+          - 59
+          - 59
+          - 1
+          - 0
+          - 60
+          indent: 1
+          code: 122
+        - !ruby/object:RPG::EventCommand
+          parameters:
           - 11
           - 47
           indent: 1
@@ -5202,6 +5629,1021 @@ root: !ruby/object:RPG::Map
           - everyone is now floating
           indent: 1
           code: 108
+        - !ruby/object:RPG::EventCommand
+          parameters:
+          - 64
+          - 64
+          - 0
+          - 0
+          - 10
+          indent: 1
+          code: 122
+        - !ruby/object:RPG::EventCommand
+          parameters:
+          - -1
+          - !ruby/object:RPG::MoveRoute
+            list:
+            - &195 !ruby/object:RPG::MoveCommand
+              parameters:
+              - coda_floatx2
+              - 0
+              - 8
+              - 0
+              code: 41
+            - &196 !ruby/object:RPG::MoveCommand
+              parameters: []
+              code: 33
+            - !ruby/object:RPG::MoveCommand
+              parameters: []
+              code: 0
+            skippable: false
+            repeat: false
+          indent: 1
+          code: 209
+        - !ruby/object:RPG::EventCommand
+          parameters:
+          - *195
+          indent: 1
+          code: 509
+        - !ruby/object:RPG::EventCommand
+          parameters:
+          - *196
+          indent: 1
+          code: 509
+        - !ruby/object:RPG::EventCommand
+          parameters:
+          - 2
+          indent: 1
+          code: 106
+        - !ruby/object:RPG::EventCommand
+          parameters:
+          - 13
+          - !ruby/object:RPG::MoveRoute
+            list:
+            - &197 !ruby/object:RPG::MoveCommand
+              parameters: []
+              code: 37
+            - &198 !ruby/object:RPG::MoveCommand
+              parameters:
+              - !ruby/object:RPG::AudioFile
+                volume: 80
+                name: ding
+                pitch: 100
+              code: 44
+            - &199 !ruby/object:RPG::MoveCommand
+              parameters: []
+              code: 7
+            - &200 !ruby/object:RPG::MoveCommand
+              parameters: []
+              code: 4
+            - &201 !ruby/object:RPG::MoveCommand
+              parameters: []
+              code: 4
+            - &202 !ruby/object:RPG::MoveCommand
+              parameters: []
+              code: 8
+            - &203 !ruby/object:RPG::MoveCommand
+              parameters: []
+              code: 8
+            - &204 !ruby/object:RPG::MoveCommand
+              parameters: []
+              code: 3
+            - &205 !ruby/object:RPG::MoveCommand
+              parameters: []
+              code: 3
+            - &206 !ruby/object:RPG::MoveCommand
+              parameters: []
+              code: 8
+            - &207 !ruby/object:RPG::MoveCommand
+              parameters: []
+              code: 8
+            - &208 !ruby/object:RPG::MoveCommand
+              parameters: []
+              code: 8
+            - &209 !ruby/object:RPG::MoveCommand
+              parameters: []
+              code: 4
+            - &210 !ruby/object:RPG::MoveCommand
+              parameters: []
+              code: 4
+            - &211 !ruby/object:RPG::MoveCommand
+              parameters: []
+              code: 4
+            - &212 !ruby/object:RPG::MoveCommand
+              parameters:
+              - !ruby/object:RPG::AudioFile
+                volume: 80
+                name: ding
+                pitch: 50
+              code: 44
+            - &213 !ruby/object:RPG::MoveCommand
+              parameters: []
+              code: 4
+            - !ruby/object:RPG::MoveCommand
+              parameters: []
+              code: 0
+            skippable: false
+            repeat: false
+          indent: 1
+          code: 209
+        - !ruby/object:RPG::EventCommand
+          parameters:
+          - *197
+          indent: 1
+          code: 509
+        - !ruby/object:RPG::EventCommand
+          parameters:
+          - *198
+          indent: 1
+          code: 509
+        - !ruby/object:RPG::EventCommand
+          parameters:
+          - *199
+          indent: 1
+          code: 509
+        - !ruby/object:RPG::EventCommand
+          parameters:
+          - *200
+          indent: 1
+          code: 509
+        - !ruby/object:RPG::EventCommand
+          parameters:
+          - *201
+          indent: 1
+          code: 509
+        - !ruby/object:RPG::EventCommand
+          parameters:
+          - *202
+          indent: 1
+          code: 509
+        - !ruby/object:RPG::EventCommand
+          parameters:
+          - *203
+          indent: 1
+          code: 509
+        - !ruby/object:RPG::EventCommand
+          parameters:
+          - *204
+          indent: 1
+          code: 509
+        - !ruby/object:RPG::EventCommand
+          parameters:
+          - *205
+          indent: 1
+          code: 509
+        - !ruby/object:RPG::EventCommand
+          parameters:
+          - *206
+          indent: 1
+          code: 509
+        - !ruby/object:RPG::EventCommand
+          parameters:
+          - *207
+          indent: 1
+          code: 509
+        - !ruby/object:RPG::EventCommand
+          parameters:
+          - *208
+          indent: 1
+          code: 509
+        - !ruby/object:RPG::EventCommand
+          parameters:
+          - *209
+          indent: 1
+          code: 509
+        - !ruby/object:RPG::EventCommand
+          parameters:
+          - *210
+          indent: 1
+          code: 509
+        - !ruby/object:RPG::EventCommand
+          parameters:
+          - *211
+          indent: 1
+          code: 509
+        - !ruby/object:RPG::EventCommand
+          parameters:
+          - *212
+          indent: 1
+          code: 509
+        - !ruby/object:RPG::EventCommand
+          parameters:
+          - *213
+          indent: 1
+          code: 509
+        - !ruby/object:RPG::EventCommand
+          parameters:
+          - 11
+          - !ruby/object:RPG::MoveRoute
+            list:
+            - &214 !ruby/object:RPG::MoveCommand
+              parameters: []
+              code: 37
+            - &215 !ruby/object:RPG::MoveCommand
+              parameters: []
+              code: 3
+            - &216 !ruby/object:RPG::MoveCommand
+              parameters: []
+              code: 4
+            - &217 !ruby/object:RPG::MoveCommand
+              parameters: []
+              code: 3
+            - &218 !ruby/object:RPG::MoveCommand
+              parameters: []
+              code: 8
+            - &219 !ruby/object:RPG::MoveCommand
+              parameters:
+              - !ruby/object:RPG::AudioFile
+                volume: 80
+                name: ding
+                pitch: 80
+              code: 44
+            - &220 !ruby/object:RPG::MoveCommand
+              parameters: []
+              code: 3
+            - &221 !ruby/object:RPG::MoveCommand
+              parameters: []
+              code: 8
+            - &222 !ruby/object:RPG::MoveCommand
+              parameters: []
+              code: 8
+            - &223 !ruby/object:RPG::MoveCommand
+              parameters: []
+              code: 3
+            - &224 !ruby/object:RPG::MoveCommand
+              parameters: []
+              code: 8
+            - &225 !ruby/object:RPG::MoveCommand
+              parameters: []
+              code: 4
+            - &226 !ruby/object:RPG::MoveCommand
+              parameters: []
+              code: 4
+            - &227 !ruby/object:RPG::MoveCommand
+              parameters: []
+              code: 4
+            - &228 !ruby/object:RPG::MoveCommand
+              parameters: []
+              code: 7
+            - &229 !ruby/object:RPG::MoveCommand
+              parameters: []
+              code: 4
+            - &230 !ruby/object:RPG::MoveCommand
+              parameters:
+              - !ruby/object:RPG::AudioFile
+                volume: 80
+                name: ding
+                pitch: 135
+              code: 44
+            - &231 !ruby/object:RPG::MoveCommand
+              parameters: []
+              code: 8
+            - !ruby/object:RPG::MoveCommand
+              parameters: []
+              code: 0
+            skippable: false
+            repeat: false
+          indent: 1
+          code: 209
+        - !ruby/object:RPG::EventCommand
+          parameters:
+          - *214
+          indent: 1
+          code: 509
+        - !ruby/object:RPG::EventCommand
+          parameters:
+          - *215
+          indent: 1
+          code: 509
+        - !ruby/object:RPG::EventCommand
+          parameters:
+          - *216
+          indent: 1
+          code: 509
+        - !ruby/object:RPG::EventCommand
+          parameters:
+          - *217
+          indent: 1
+          code: 509
+        - !ruby/object:RPG::EventCommand
+          parameters:
+          - *218
+          indent: 1
+          code: 509
+        - !ruby/object:RPG::EventCommand
+          parameters:
+          - *219
+          indent: 1
+          code: 509
+        - !ruby/object:RPG::EventCommand
+          parameters:
+          - *220
+          indent: 1
+          code: 509
+        - !ruby/object:RPG::EventCommand
+          parameters:
+          - *221
+          indent: 1
+          code: 509
+        - !ruby/object:RPG::EventCommand
+          parameters:
+          - *222
+          indent: 1
+          code: 509
+        - !ruby/object:RPG::EventCommand
+          parameters:
+          - *223
+          indent: 1
+          code: 509
+        - !ruby/object:RPG::EventCommand
+          parameters:
+          - *224
+          indent: 1
+          code: 509
+        - !ruby/object:RPG::EventCommand
+          parameters:
+          - *225
+          indent: 1
+          code: 509
+        - !ruby/object:RPG::EventCommand
+          parameters:
+          - *226
+          indent: 1
+          code: 509
+        - !ruby/object:RPG::EventCommand
+          parameters:
+          - *227
+          indent: 1
+          code: 509
+        - !ruby/object:RPG::EventCommand
+          parameters:
+          - *228
+          indent: 1
+          code: 509
+        - !ruby/object:RPG::EventCommand
+          parameters:
+          - *229
+          indent: 1
+          code: 509
+        - !ruby/object:RPG::EventCommand
+          parameters:
+          - *230
+          indent: 1
+          code: 509
+        - !ruby/object:RPG::EventCommand
+          parameters:
+          - *231
+          indent: 1
+          code: 509
+        - !ruby/object:RPG::EventCommand
+          parameters:
+          - 14
+          - !ruby/object:RPG::MoveRoute
+            list:
+            - &232 !ruby/object:RPG::MoveCommand
+              parameters: []
+              code: 37
+            - &233 !ruby/object:RPG::MoveCommand
+              parameters: []
+              code: 8
+            - &234 !ruby/object:RPG::MoveCommand
+              parameters:
+              - !ruby/object:RPG::AudioFile
+                volume: 80
+                name: ding
+                pitch: 105
+              code: 44
+            - &235 !ruby/object:RPG::MoveCommand
+              parameters: []
+              code: 3
+            - &236 !ruby/object:RPG::MoveCommand
+              parameters: []
+              code: 3
+            - &237 !ruby/object:RPG::MoveCommand
+              parameters: []
+              code: 8
+            - &238 !ruby/object:RPG::MoveCommand
+              parameters: []
+              code: 8
+            - &239 !ruby/object:RPG::MoveCommand
+              parameters: []
+              code: 8
+            - &240 !ruby/object:RPG::MoveCommand
+              parameters: []
+              code: 3
+            - &241 !ruby/object:RPG::MoveCommand
+              parameters: []
+              code: 8
+            - &242 !ruby/object:RPG::MoveCommand
+              parameters: []
+              code: 4
+            - &243 !ruby/object:RPG::MoveCommand
+              parameters: []
+              code: 7
+            - &244 !ruby/object:RPG::MoveCommand
+              parameters: []
+              code: 7
+            - &245 !ruby/object:RPG::MoveCommand
+              parameters: []
+              code: 4
+            - &246 !ruby/object:RPG::MoveCommand
+              parameters: []
+              code: 8
+            - &247 !ruby/object:RPG::MoveCommand
+              parameters: []
+              code: 4
+            - &248 !ruby/object:RPG::MoveCommand
+              parameters:
+              - !ruby/object:RPG::AudioFile
+                volume: 80
+                name: doodah
+                pitch: 100
+              code: 44
+            - &249 !ruby/object:RPG::MoveCommand
+              parameters: []
+              code: 4
+            - &250 !ruby/object:RPG::MoveCommand
+              parameters: []
+              code: 4
+            - !ruby/object:RPG::MoveCommand
+              parameters: []
+              code: 0
+            skippable: false
+            repeat: false
+          indent: 1
+          code: 209
+        - !ruby/object:RPG::EventCommand
+          parameters:
+          - *232
+          indent: 1
+          code: 509
+        - !ruby/object:RPG::EventCommand
+          parameters:
+          - *233
+          indent: 1
+          code: 509
+        - !ruby/object:RPG::EventCommand
+          parameters:
+          - *234
+          indent: 1
+          code: 509
+        - !ruby/object:RPG::EventCommand
+          parameters:
+          - *235
+          indent: 1
+          code: 509
+        - !ruby/object:RPG::EventCommand
+          parameters:
+          - *236
+          indent: 1
+          code: 509
+        - !ruby/object:RPG::EventCommand
+          parameters:
+          - *237
+          indent: 1
+          code: 509
+        - !ruby/object:RPG::EventCommand
+          parameters:
+          - *238
+          indent: 1
+          code: 509
+        - !ruby/object:RPG::EventCommand
+          parameters:
+          - *239
+          indent: 1
+          code: 509
+        - !ruby/object:RPG::EventCommand
+          parameters:
+          - *240
+          indent: 1
+          code: 509
+        - !ruby/object:RPG::EventCommand
+          parameters:
+          - *241
+          indent: 1
+          code: 509
+        - !ruby/object:RPG::EventCommand
+          parameters:
+          - *242
+          indent: 1
+          code: 509
+        - !ruby/object:RPG::EventCommand
+          parameters:
+          - *243
+          indent: 1
+          code: 509
+        - !ruby/object:RPG::EventCommand
+          parameters:
+          - *244
+          indent: 1
+          code: 509
+        - !ruby/object:RPG::EventCommand
+          parameters:
+          - *245
+          indent: 1
+          code: 509
+        - !ruby/object:RPG::EventCommand
+          parameters:
+          - *246
+          indent: 1
+          code: 509
+        - !ruby/object:RPG::EventCommand
+          parameters:
+          - *247
+          indent: 1
+          code: 509
+        - !ruby/object:RPG::EventCommand
+          parameters:
+          - *248
+          indent: 1
+          code: 509
+        - !ruby/object:RPG::EventCommand
+          parameters:
+          - *249
+          indent: 1
+          code: 509
+        - !ruby/object:RPG::EventCommand
+          parameters:
+          - *250
+          indent: 1
+          code: 509
+        - !ruby/object:RPG::EventCommand
+          parameters:
+          - 4
+          - 8
+          - 0
+          indent: 1
+          code: 111
+        - !ruby/object:RPG::EventCommand
+          parameters:
+          - "$game_self_switches[[313,12,'A']] = true"
+          indent: 2
+          code: 355
+        - !ruby/object:RPG::EventCommand
+          parameters:
+          - "$game_map.need_refresh = true"
+          indent: 2
+          code: 655
+        - !ruby/object:RPG::EventCommand
+          parameters:
+          - 2
+          indent: 2
+          code: 106
+        - !ruby/object:RPG::EventCommand
+          parameters:
+          - 12
+          - !ruby/object:RPG::MoveRoute
+            list:
+            - &251 !ruby/object:RPG::MoveCommand
+              parameters: []
+              code: 37
+            - &252 !ruby/object:RPG::MoveCommand
+              parameters: []
+              code: 7
+            - &253 !ruby/object:RPG::MoveCommand
+              parameters: []
+              code: 4
+            - &254 !ruby/object:RPG::MoveCommand
+              parameters: []
+              code: 4
+            - &255 !ruby/object:RPG::MoveCommand
+              parameters: []
+              code: 4
+            - &256 !ruby/object:RPG::MoveCommand
+              parameters: []
+              code: 3
+            - &257 !ruby/object:RPG::MoveCommand
+              parameters: []
+              code: 8
+            - &258 !ruby/object:RPG::MoveCommand
+              parameters: []
+              code: 4
+            - &259 !ruby/object:RPG::MoveCommand
+              parameters: []
+              code: 4
+            - &260 !ruby/object:RPG::MoveCommand
+              parameters: []
+              code: 4
+            - &261 !ruby/object:RPG::MoveCommand
+              parameters: []
+              code: 3
+            - &262 !ruby/object:RPG::MoveCommand
+              parameters: []
+              code: 4
+            - &263 !ruby/object:RPG::MoveCommand
+              parameters: []
+              code: 8
+            - &264 !ruby/object:RPG::MoveCommand
+              parameters: []
+              code: 8
+            - &265 !ruby/object:RPG::MoveCommand
+              parameters: []
+              code: 8
+            - &266 !ruby/object:RPG::MoveCommand
+              parameters: []
+              code: 8
+            - &267 !ruby/object:RPG::MoveCommand
+              parameters: []
+              code: 8
+            - !ruby/object:RPG::MoveCommand
+              parameters: []
+              code: 0
+            skippable: false
+            repeat: false
+          indent: 2
+          code: 209
+        - !ruby/object:RPG::EventCommand
+          parameters:
+          - *251
+          indent: 2
+          code: 509
+        - !ruby/object:RPG::EventCommand
+          parameters:
+          - *252
+          indent: 2
+          code: 509
+        - !ruby/object:RPG::EventCommand
+          parameters:
+          - *253
+          indent: 2
+          code: 509
+        - !ruby/object:RPG::EventCommand
+          parameters:
+          - *254
+          indent: 2
+          code: 509
+        - !ruby/object:RPG::EventCommand
+          parameters:
+          - *255
+          indent: 2
+          code: 509
+        - !ruby/object:RPG::EventCommand
+          parameters:
+          - *256
+          indent: 2
+          code: 509
+        - !ruby/object:RPG::EventCommand
+          parameters:
+          - *257
+          indent: 2
+          code: 509
+        - !ruby/object:RPG::EventCommand
+          parameters:
+          - *258
+          indent: 2
+          code: 509
+        - !ruby/object:RPG::EventCommand
+          parameters:
+          - *259
+          indent: 2
+          code: 509
+        - !ruby/object:RPG::EventCommand
+          parameters:
+          - *260
+          indent: 2
+          code: 509
+        - !ruby/object:RPG::EventCommand
+          parameters:
+          - *261
+          indent: 2
+          code: 509
+        - !ruby/object:RPG::EventCommand
+          parameters:
+          - *262
+          indent: 2
+          code: 509
+        - !ruby/object:RPG::EventCommand
+          parameters:
+          - *263
+          indent: 2
+          code: 509
+        - !ruby/object:RPG::EventCommand
+          parameters:
+          - *264
+          indent: 2
+          code: 509
+        - !ruby/object:RPG::EventCommand
+          parameters:
+          - *265
+          indent: 2
+          code: 509
+        - !ruby/object:RPG::EventCommand
+          parameters:
+          - *266
+          indent: 2
+          code: 509
+        - !ruby/object:RPG::EventCommand
+          parameters:
+          - *267
+          indent: 2
+          code: 509
+        - !ruby/object:RPG::EventCommand
+          parameters: []
+          indent: 2
+          code: 0
+        - !ruby/object:RPG::EventCommand
+          parameters: []
+          indent: 1
+          code: 412
+        - !ruby/object:RPG::EventCommand
+          parameters:
+          - -1
+          - !ruby/object:RPG::MoveRoute
+            list:
+            - &268 !ruby/object:RPG::MoveCommand
+              parameters: []
+              code: 37
+            - &269 !ruby/object:RPG::MoveCommand
+              parameters: []
+              code: 4
+            - &270 !ruby/object:RPG::MoveCommand
+              parameters: []
+              code: 3
+            - &271 !ruby/object:RPG::MoveCommand
+              parameters: []
+              code: 3
+            - &272 !ruby/object:RPG::MoveCommand
+              parameters: []
+              code: 6
+            - &273 !ruby/object:RPG::MoveCommand
+              parameters: []
+              code: 3
+            - &274 !ruby/object:RPG::MoveCommand
+              parameters: []
+              code: 3
+            - &275 !ruby/object:RPG::MoveCommand
+              parameters: []
+              code: 3
+            - &276 !ruby/object:RPG::MoveCommand
+              parameters: []
+              code: 3
+            - &277 !ruby/object:RPG::MoveCommand
+              parameters: []
+              code: 4
+            - &278 !ruby/object:RPG::MoveCommand
+              parameters: []
+              code: 4
+            - &279 !ruby/object:RPG::MoveCommand
+              parameters: []
+              code: 2
+            - &280 !ruby/object:RPG::MoveCommand
+              parameters: []
+              code: 4
+            - &281 !ruby/object:RPG::MoveCommand
+              parameters: []
+              code: 4
+            - &282 !ruby/object:RPG::MoveCommand
+              parameters: []
+              code: 3
+            - &283 !ruby/object:RPG::MoveCommand
+              parameters: []
+              code: 4
+            - &284 !ruby/object:RPG::MoveCommand
+              parameters: []
+              code: 4
+            - &285 !ruby/object:RPG::MoveCommand
+              parameters: []
+              code: 7
+            - &286 !ruby/object:RPG::MoveCommand
+              parameters: []
+              code: 4
+            - &287 !ruby/object:RPG::MoveCommand
+              parameters: []
+              code: 8
+            - &288 !ruby/object:RPG::MoveCommand
+              parameters: []
+              code: 4
+            - &289 !ruby/object:RPG::MoveCommand
+              parameters: []
+              code: 7
+            - &290 !ruby/object:RPG::MoveCommand
+              parameters: []
+              code: 8
+            - &291 !ruby/object:RPG::MoveCommand
+              parameters: []
+              code: 8
+            - &292 !ruby/object:RPG::MoveCommand
+              parameters: []
+              code: 38
+            - &293 !ruby/object:RPG::MoveCommand
+              parameters:
+              - snowballschancex2
+              - 0
+              - 8
+              - 0
+              code: 41
+            - &294 !ruby/object:RPG::MoveCommand
+              parameters: []
+              code: 34
+            - !ruby/object:RPG::MoveCommand
+              parameters: []
+              code: 0
+            skippable: false
+            repeat: false
+          indent: 1
+          code: 209
+        - !ruby/object:RPG::EventCommand
+          parameters:
+          - *268
+          indent: 1
+          code: 509
+        - !ruby/object:RPG::EventCommand
+          parameters:
+          - *269
+          indent: 1
+          code: 509
+        - !ruby/object:RPG::EventCommand
+          parameters:
+          - *270
+          indent: 1
+          code: 509
+        - !ruby/object:RPG::EventCommand
+          parameters:
+          - *271
+          indent: 1
+          code: 509
+        - !ruby/object:RPG::EventCommand
+          parameters:
+          - *272
+          indent: 1
+          code: 509
+        - !ruby/object:RPG::EventCommand
+          parameters:
+          - *273
+          indent: 1
+          code: 509
+        - !ruby/object:RPG::EventCommand
+          parameters:
+          - *274
+          indent: 1
+          code: 509
+        - !ruby/object:RPG::EventCommand
+          parameters:
+          - *275
+          indent: 1
+          code: 509
+        - !ruby/object:RPG::EventCommand
+          parameters:
+          - *276
+          indent: 1
+          code: 509
+        - !ruby/object:RPG::EventCommand
+          parameters:
+          - *277
+          indent: 1
+          code: 509
+        - !ruby/object:RPG::EventCommand
+          parameters:
+          - *278
+          indent: 1
+          code: 509
+        - !ruby/object:RPG::EventCommand
+          parameters:
+          - *279
+          indent: 1
+          code: 509
+        - !ruby/object:RPG::EventCommand
+          parameters:
+          - *280
+          indent: 1
+          code: 509
+        - !ruby/object:RPG::EventCommand
+          parameters:
+          - *281
+          indent: 1
+          code: 509
+        - !ruby/object:RPG::EventCommand
+          parameters:
+          - *282
+          indent: 1
+          code: 509
+        - !ruby/object:RPG::EventCommand
+          parameters:
+          - *283
+          indent: 1
+          code: 509
+        - !ruby/object:RPG::EventCommand
+          parameters:
+          - *284
+          indent: 1
+          code: 509
+        - !ruby/object:RPG::EventCommand
+          parameters:
+          - *285
+          indent: 1
+          code: 509
+        - !ruby/object:RPG::EventCommand
+          parameters:
+          - *286
+          indent: 1
+          code: 509
+        - !ruby/object:RPG::EventCommand
+          parameters:
+          - *287
+          indent: 1
+          code: 509
+        - !ruby/object:RPG::EventCommand
+          parameters:
+          - *288
+          indent: 1
+          code: 509
+        - !ruby/object:RPG::EventCommand
+          parameters:
+          - *289
+          indent: 1
+          code: 509
+        - !ruby/object:RPG::EventCommand
+          parameters:
+          - *290
+          indent: 1
+          code: 509
+        - !ruby/object:RPG::EventCommand
+          parameters:
+          - *291
+          indent: 1
+          code: 509
+        - !ruby/object:RPG::EventCommand
+          parameters:
+          - *292
+          indent: 1
+          code: 509
+        - !ruby/object:RPG::EventCommand
+          parameters:
+          - *293
+          indent: 1
+          code: 509
+        - !ruby/object:RPG::EventCommand
+          parameters:
+          - *294
+          indent: 1
+          code: 509
+        - !ruby/object:RPG::EventCommand
+          parameters:
+          - 120
+          indent: 1
+          code: 106
+        - !ruby/object:RPG::EventCommand
+          parameters:
+          - 64
+          - 64
+          - 0
+          - 0
+          - 11
+          indent: 1
+          code: 122
+        - !ruby/object:RPG::EventCommand
+          parameters:
+          - 17
+          indent: 1
+          code: 117
+        - !ruby/object:RPG::EventCommand
+          parameters:
+          - 23
+          - 23
+          - 1
+          indent: 1
+          code: 121
+        - !ruby/object:RPG::EventCommand
+          parameters:
+          - 12
+          - 12
+          - 1
+          indent: 1
+          code: 121
+        - !ruby/object:RPG::EventCommand
+          parameters:
+          - 18
+          indent: 1
+          code: 117
+        - !ruby/object:RPG::EventCommand
+          parameters:
+          - give topaz their extra friendship points
+          indent: 1
+          code: 108
+        - !ruby/object:RPG::EventCommand
+          parameters:
+          - 35
+          - 35
+          - 1
+          - 0
+          - 2
+          indent: 1
+          code: 122
+        - !ruby/object:RPG::EventCommand
+          parameters:
+          - 36
+          indent: 1
+          code: 117
+        - !ruby/object:RPG::EventCommand
+          parameters:
+          - Your friendship value with Topaz
+          indent: 1
+          code: 101
+        - !ruby/object:RPG::EventCommand
+          parameters:
+          - has increased by 2!
+          indent: 1
+          code: 401
         - !ruby/object:RPG::EventCommand
           parameters: []
           indent: 1
@@ -6694,13 +8136,13 @@ root: !ruby/object:RPG::Map
     - 689
     - 689
     - 689
+    - 438
     - 689
     - 689
     - 689
     - 689
     - 689
-    - 689
-    - 689
+    - 438
     - 689
     - 689
     - 689
@@ -8271,7 +9713,7 @@ root: !ruby/object:RPG::Map
     - 469
     - 470
     - 0
-    - 0
+    - 505
     - 0
     - 0
     - 0
